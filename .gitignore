@@ -1,0 +1,13 @@
+# Xcode 生成的临时文件
+.build/
+DerivedData/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# 用户级配置
+*.xcuserdatad
+xcuserdata/
+
+# macOS
+.DS_Store
